@@ -1,4 +1,6 @@
 # getbeel MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-editbyapp-getbeel-mcp-956dcd3d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-editbyapp-getbeel-mcp-956dcd3d)
+
 
 getbeel's hosted MCP server lets AI agents create, validate and send Italian e-invoices (FatturaPA) through SDI. Every invoice waits for your approval before it is sent. Endpoint: https://www.getbeel.com/api/mcp (Streamable HTTP). Auth: OAuth 2.1 or API key.
 
