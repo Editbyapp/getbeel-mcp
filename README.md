@@ -104,9 +104,9 @@ The agent calls `create_invoice_draft`, then `validate_invoice`, shows you the r
 
 ## Tools
 
-The list comes from the tool definitions in the server code (160 tools on 2026-12-11). Which ones a client sees depends on the key's or connection's scopes; the [docs](https://docs.getbeel.com/en/api/mcp#tools) list every argument. Every tool also takes `company_id` to act on a client company (accountants).
+The list comes from the tool definitions in the server code (167 tools on 2026-12-11; a normal key sees 164, three `tax_rules:admin` tools are for getbeel staff). Which ones a client sees depends on the key's or connection's scopes; the [docs](https://docs.getbeel.com/en/api/mcp#tools) list every argument. Every tool also takes `company_id` to act on a client company (accountants).
 
-### Issued invoices (fatture emesse) (50)
+### Issued invoices (fatture emesse) (57)
 
 | Tool | What it does | Scope |
 | --- | --- | --- |
@@ -136,6 +136,13 @@ The list comes from the tool definitions in the server code (160 tools on 2026-1
 | `accept_quote` | Mark a quote accepted | `invoices:write` |
 | `decline_quote` | Mark a quote declined | `invoices:write` |
 | `get_quote_pdf` | Get a quote as PDF | `invoices:read` |
+| `list_delivery_notes` | List delivery notes (DDT) | `invoices:read` |
+| `get_delivery_note` | Get a delivery note (DDT) | `invoices:read` |
+| `save_delivery_note` | Create, update or issue a delivery note (DDT) | `invoices:write` |
+| `delete_delivery_note` ⚠️ | Delete a delivery note (DDT) | `invoices:write` |
+| `send_delivery_note` ⚠️ | Email a delivery note | `invoices:write` |
+| `get_delivery_note_pdf` | Get a delivery note as PDF | `invoices:read` |
+| `create_deferred_invoice` | Bill delivery notes in a deferred invoice | `invoices:write` |
 | `create_item` | Save an item | `invoices:write` |
 | `update_item` | Update a saved item | `invoices:write` |
 | `delete_item` ⚠️ | Delete a saved item | `invoices:write` |
@@ -149,7 +156,7 @@ The list comes from the tool definitions in the server code (160 tools on 2026-1
 | `resume_recurring_invoice` | Resume a recurring invoice | `invoices:write` |
 | `delete_recurring_invoice` ⚠️ | Delete a recurring invoice | `invoices:write` |
 | `get_xml` | Get the XML of a document | `invoices:read` |
-| `export_xml` | Export XML as a ZIP | `invoices:read` |
+| `export_xml` | Export XML or CSV | `invoices:read` |
 | `get_reminder_settings` | Get the payment reminder settings | `invoices:read` |
 | `update_reminder_settings` | Change the payment reminder settings | `invoices:write` |
 | `get_autofattura` | Get autofatture | `invoices:read` |
