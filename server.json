@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getbeel/getbeel",
+  "title": "Getbeel",
+  "description": "Create, validate and send Italian SDI e-invoices (FatturaPA) from AI agents, approved before sending",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.getbeel.com/it/mcp",
+  "icons": [
+    {
+      "src": "https://www.getbeel.com/images/favicon/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.getbeel.com/api/mcp"
+    }
+  ]
+}
